@@ -20,8 +20,6 @@ This repository will house multiple standalone programs, each focusing on a diff
 * **[03] Guitar Chord Recognizer:** Detecting finger placement on a guitar fretboard to identify standard tuning chords in real-time. *(Planned)*
 
 ## Getting Started
-
-### 1. Prerequisites
 **Hardware:**
 * **Camera:** Hanwha Wisenet QNV-7080R (or similar Hanwha IP camera)
 * **Power:** PoE (Power over Ethernet) Injector (e.g., Procet) 
