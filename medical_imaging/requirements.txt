@@ -1,0 +1,7 @@
+streamlit
+agno
+google-genai
+ddgs
+opencv-python
+pillow
+python-dotenv
